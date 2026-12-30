@@ -2,7 +2,7 @@
 
 Material de acompañamiento del libro de Fernando Sandoya (Grupo Editorial JB, 2027). Aquí están los programas en Python que calculan todos los números, cuadros y figuras del libro, las hojas de Excel de cada capítulo, los datos que se pueden difundir y una guía de uso por capítulo.
 
-El texto del libro no está en este repositorio, puede ser adquirido a través de la plataforma Amazon.
+El texto del libro no está en este repositorio. Estará a la venta en Amazon desde el 1 de marzo de 2027.
 
 ## Qué contiene
 
