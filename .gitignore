@@ -1,0 +1,21 @@
+# Resultados que generan los programas
+numeros/
+figuras/
+__pycache__/
+*.pyc
+
+# Tablas de terceros que no se pueden redistribuir (véase datos/LEAME.md)
+datos/cepal2010_ecuador.csv
+datos/cepal_ecuador_1950_2010.csv
+
+# El libro no forma parte del repositorio
+*.tex
+*.pdf
+*.aux
+*.log
+*.bib
+
+# Archivos temporales de Excel y del sistema
+~$*.xlsx
+.DS_Store
+Thumbs.db

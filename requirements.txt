@@ -1,0 +1,6 @@
+# Probado con Python 3.13 y con numpy 2.5, scipy 1.18, matplotlib 3.11, sympy 1.14 y openpyxl 3.1
+numpy
+scipy
+matplotlib
+sympy
+openpyxl
